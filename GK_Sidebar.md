@@ -1,4 +1,4 @@
-Main topics discussed:
+Topics discussed:
 * [Game State / Scene Flow](https://github.com/UnityTechnologies/GalacticKittens/wiki/Game-State---Scene-Flow)
 
 * [Connection Flow](https://github.com/UnityTechnologies/GalacticKittens/wiki/Connection-Flow)
