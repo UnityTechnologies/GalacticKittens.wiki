@@ -1,3 +1,5 @@
+In this document, we'll show you how to play Galactic Kittens from the Editor, and how to build it and play locally with multiple clients!
+
 ### **From the Editor:**
 
 1. Open the project. You can start with the latest **Unity Editor ver. 2020.3**
