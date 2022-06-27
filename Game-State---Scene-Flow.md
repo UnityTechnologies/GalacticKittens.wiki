@@ -1,5 +1,4 @@
-# Game State / Scene Flow
-The following scenes that define the main flow of the game:
+These are the following scenes that define the main flow of the game:
 
 * **Bootstrap:** Set up the NetworkManager  and the LoadingSceneManager instances. Note: The NetworkManager is a singleton class that comes with the Netcode API. LoadingSceneManager was made for this project, and is also a singleton. This scene should only be used once per execution of the application. Afterwards, there’s no reason to use it again. 
 
