@@ -1,5 +1,6 @@
-Topics discussed:
-* [Setup Instructions](https://github.com/UnityTechnologies/GalacticKittens/wiki/Setup-Instructions)
+[Setup Instructions](https://github.com/UnityTechnologies/GalacticKittens/wiki/Setup-Instructions)
+
+Developer Guide:
 
 * [Game State / Scene Flow](https://github.com/UnityTechnologies/GalacticKittens/wiki/Game-State---Scene-Flow)
 
