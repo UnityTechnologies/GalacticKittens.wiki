@@ -1,4 +1,4 @@
-There are 4 characters to choose from:
+There are 4 main characters to choose from:
 <table>
   <tr>
     <th>
