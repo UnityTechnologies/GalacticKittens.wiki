@@ -12,6 +12,6 @@ Developer Guide:
   * [Audio Manager](https://github.com/UnityTechnologies/GalacticKittens/wiki/Audio-Manager)
 
 * Characters:
-  * [Player Spaceship](https://github.com/UnityTechnologies/GalacticKittens/wiki/Player-Spaceship)
+  * [Space Explorers](https://github.com/UnityTechnologies/GalacticKittens/wiki/Player-Spaceship)
   * [Basic Enemies](https://github.com/UnityTechnologies/GalacticKittens/wiki/Basic-Enemies)
   * [Boss Battle](https://github.com/UnityTechnologies/GalacticKittens/wiki/Boss-Battle)
