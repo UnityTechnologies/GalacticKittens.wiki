@@ -9,6 +9,7 @@ Developer Guide:
 * Important code classes:
   * [Loading Scene Manager](https://github.com/UnityTechnologies/GalacticKittens/wiki/LoadingSceneManager)
   * [Network Object Spawner](https://github.com/UnityTechnologies/GalacticKittens/wiki/Network-Object-Spawner)
+  * [Network Object Despawner](https://github.com/UnityTechnologies/GalacticKittens/wiki/Network-Object-Despawner)
   * [Audio Manager](https://github.com/UnityTechnologies/GalacticKittens/wiki/Audio-Manager)
 
 * Characters:
