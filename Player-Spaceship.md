@@ -62,16 +62,16 @@ The player ship has different values that can be modified from the inspector:
 * `Dark color`: alternative color to identify the character used on different UI and effects.
 
 ### Client Info
-* `ClientId`: id of the client who select this character
+* `ClientId`: id of the client who selected this character
 
 * `PlayerId`: player id of this character can only be (1,2,3 or 4)
 
-* `IsSelected`: a boolean to check if this character is selected.
+* `IsSelected`: a boolean to check if this character is selected
 
 ### Score
-* `Enemies destroyed`: number of enemies this character destroys
+* `Enemies destroyed`: number of enemies this character destroyed during the game session
 
-* `Power ups used`: number of power ups the player use
+* `Power ups used`: number of power ups the player used during the game session
 
 <br>
 
