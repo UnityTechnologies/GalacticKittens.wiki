@@ -85,4 +85,4 @@ Note that when this manager gets initialized, the game listens to the [`OnLoadCo
 
 The game code will use the `NetworkManager.SceneManagment` for loading the new scene, this is only done by the server. The local loading uses Unity's local `SceneManagment` for loading a new scene.
 
-More information about scene management in NGO [here](https://docs-multiplayer.unity3d.com/netcode/current/basics/scene-management).
+More information about scene management in NGO [here](https://docs-multiplayer.unity3d.com/netcode/current/basics/scenemanagement/scene-management-overview).
