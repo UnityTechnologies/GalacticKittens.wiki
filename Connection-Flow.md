@@ -157,7 +157,7 @@ public class CharacterSelectionManager : SingletonNetwork<CharacterSelectionMana
 }
 ```
 
-On the GameplayManager we need to defeat the player, then the player updates the UI and syncs to clients:
+If a player decides to quit the game during the `Gameplay` scene, we defeat that player's spaceship on the `GameplayManager`, which then updates the UI and syncs the status to the other clients:
 ```C#
 public class GameplayManager : SingletonNetwork<GameplayManager>
 {
