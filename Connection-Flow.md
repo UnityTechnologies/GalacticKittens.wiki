@@ -1,4 +1,4 @@
-The connection of clients starts with the `MenuManager` script where a player can start a new session as a `host` or join an existing session  as a `client`. This script makes the calls to the NetworkManager commands `StartHost()` or `StartClient()`, which come built in with the Netcode library:
+The connection of clients starts with the `MenuManager` script where a player can start a new session as a `host` or join an existing session  as a `client`. This script makes the calls to the `NetworkManager` methods `StartHost()` or `StartClient()`, which come built in with the NGO library:
 
 The main menu you see when you start the game:
 ![MainMenu](https://user-images.githubusercontent.com/50964911/175998438-77bb1442-017c-4377-94f9-b8a3186353c3.png)
@@ -39,10 +39,11 @@ public class MenuManager : MonoBehaviour
 
 When a host starts the network session it is created and it loads the next scene, `CharacterSelection`.
 
-When a client joins the active session, it automatically is sent to the scene where the host is. This happens because we have selected that the `NetworkManager` takes care of it. The NetworkManager by default has automatic scene management enabled:
+When a client joins the active session, it automatically is sent to the scene where the host is. This happens because we have selected that the `NetworkManager` takes care of it. `NetworkManager` by default has automatic scene management enabled:
 
 ![enableSceneManagement](https://user-images.githubusercontent.com/50964911/175998530-754f5c8c-5764-4336-b4fd-c3d73dbb1d38.png)
-> Developers can disable this option and manually handle changing scenes. But it would affect the flow of the game, potentially breaking it.
+
+This game sample uses automatic scene management, but developers can disable this option in their projects, and create their own [custom scene management](https://docs-multiplayer.unity3d.com/netcode/current/basics/scenemanagement/custom-management) logic.
 
 <br>
 
@@ -51,7 +52,7 @@ When a client joins the active session, it automatically is sent to the scene wh
 So we need to check if the client can join. We use the script `ClientConnection` to verify if the client is allowed to enter the session:
 ![clientConnection](https://user-images.githubusercontent.com/50964911/175998606-690f6377-64da-4308-a274-c2f68ba5db76.png)
 
->In the editor on ClientConnection the developer can modify the number of clients permitted to join.
+>This game sample is designed to have up to four players, but developers can use this same technique in their projects to have even more players.
 
 The `ClientConnection` has a method to check if the client is allowed to enter the game. We need to check two options, when the player is on the character selection screen and when the actual game starts. This is because when on the selection screen we check the network manager for the number of players connected and we determine if we are allowed to enter or not.
 
@@ -122,7 +123,7 @@ When a client disconnects for the network session, we need to register to the ev
 
 The `CharacterSelectionManager` and `GameplayManager` register to the event and control what to do in case a client leaves the game.
 
-For the `CharacterSelectionManager` the game needs to remove the client and update the UI and characterData on server and all clients:
+For the `CharacterSelectionManager` the game needs to remove the client and update the UI and `characterData` on server and all clients:
 ```C#
 public class CharacterSelectionManager : SingletonNetwork<CharacterSelectionManager>
 {
