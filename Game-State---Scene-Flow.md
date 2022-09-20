@@ -1,6 +1,6 @@
 These are the following scenes that define the main flow of the game:
 
-* **Bootstrap:** Set up the NetworkManager  and the LoadingSceneManager instances. Note: The NetworkManager is a singleton class that comes with the Netcode API. LoadingSceneManager was made for this project, and is also a singleton. This scene should only be used once per execution of the application. Afterwards, there’s no reason to use it again. 
+* **Bootstrap:** Set up the [NetworkManager](https://docs-multiplayer.unity3d.com/netcode/current/components/networkmanager)  and the `LoadingSceneManager` instance. Note: `NetworkManager` is a singleton class that comes with the Netcode API. `LoadingSceneManager` was made for this project, and is also a singleton. This scene should only be used once per execution of the application. Afterwards, there’s no reason to use it again. 
 
 * **Menu:** The initial menu of the game, this is the only scene in the game that needs to load on local because there is no network session active.
 
@@ -14,7 +14,7 @@ These are the following scenes that define the main flow of the game:
 
 * **Defeat:** Scene to show score of the player and exit to the menu scene.
 
-This is how the scenes are laid out, every scene has a manage classr that sets up the initial information needed to play the scene, on a network session normally you want to spawn a player that every client will control:<br>
+This is how the scenes are laid out, every scene has a manager class that sets up the initial information needed to play the scene. On a networked session, you'd normally want to spawn a player for every connected client:<br>
 ![listOfMainScenes](https://user-images.githubusercontent.com/50964911/175995854-22186283-a936-49d9-9522-bf4799e97b0e.png)
 
 
