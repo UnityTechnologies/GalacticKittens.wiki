@@ -47,9 +47,9 @@ This game sample uses automatic scene management, but developers can disable thi
 
 <br>
 
-### Checking if Clients can Join
+### Checking if clients can join
 
-So we need to check if the client can join. We use the script `ClientConnection` to verify if the client is allowed to enter the session:
+If you need to check if the client can join, use the script `ClientConnection` to verify if the client is allowed to enter the session:
 ![clientConnection](https://user-images.githubusercontent.com/50964911/175998606-690f6377-64da-4308-a274-c2f68ba5db76.png)
 
 >This game sample is designed to have up to four players, but developers can use this same technique in their projects to have even more players.
@@ -114,7 +114,7 @@ public class ClientConnection : SingletonNetwork<ClientConnection>
 }
 ```
 
-### Client Disconnect
+### Client disconnect
 When a client disconnects for the network session, we need to register to the event `OnClientDisconnectCallback` from the `NetworkManager`. This event is fire and we can catch which client disconnects and use it to control what will happen. 
 
 >It's important to take note that when the server/host is shutdown by force *(pressing the close on the window or F4)* this event does not fire and the clients can't do anything, only force-close to the game.
