@@ -1,6 +1,6 @@
-In this document, we'll show you how to play Galactic Kittens from the Editor, and how to build it and play locally with multiple clients!
+In this document, we'll show you how to play Galactic Kittens from the Editor, and how to build it and play locally with multiple clients.
 
-### **From the Editor:**
+### **From the editor:**
 
 1. Open the project. You can start with the latest **Unity Editor ver. 2020.3**
 
@@ -20,16 +20,16 @@ In this document, we'll show you how to play Galactic Kittens from the Editor, a
 7. The game will automatically take you to the `Controls` scene, and then shortly after will transition to the main gameplay.
 <img src="https://user-images.githubusercontent.com/50964911/176006156-4830513d-c40a-410c-b8b9-047669c9341b.png" style="width:70%;height:70%">
 
-### **From a Build:**
+### **From a build:**
 1. Open the project. You can start with the latest **Unity Editor ver. 2020.3**
 
-2. Open the build menu, by clicking on `File\BuildSettings...` on the main menu toolbar. Build the game as it is, by clicking on the `Build` button below:
+2. Open the build menu by clicking on `File\BuildSettings...` on the main menu toolbar. Build the game as it is by clicking on the `Build` button below:
 <img src="https://user-images.githubusercontent.com/50964911/176006260-d8196c6b-e5c5-4fc3-9713-01d1360b6292.png" style="width:60%;height:60%">
 
-3. Open the output executable, and play the game. Follow the same steps as running from the editor to play the game, starting at step **#4**.
+3. Open the output executable and play the game. Follow the same steps as running from the editor to play the game, starting at step **#4**.
 <img src="https://user-images.githubusercontent.com/50964911/176006352-f3c84a39-9089-45c9-9567-e3d0deefef26.gif" style="width:50%;height:50%">
 
-### **Testing Local Multiplayer:**
+### **Testing local multiplayer:**
 
 1. Build the game following the instructions above.
 
@@ -39,10 +39,10 @@ In this document, we'll show you how to play Galactic Kittens from the Editor, a
 3. Open another instance of the game, and run it as the client, by clicking on the **JOIN** button:
 <img src="https://user-images.githubusercontent.com/50964911/176006496-551bb33d-ccc5-4ec3-9bdf-daf78fd4fa9b.png" style="width:50%;height:50%">
 
-4. The client instance will now join the host's networked session! Now select a character on both running instances, and  click on the **READY!** button:
+4. The client instance will now join the host's networked session. Now select a character on both running instances and click on the **READY!** button:
 <img src="https://user-images.githubusercontent.com/50964911/176006570-6e7bb579-c43b-4d25-aaf8-5e134db41379.png" style="width:50%;height:50%">
 
-5. Both instances will now automatically proceed to the gameplay stage, after displaying the controls:
+5. Both instances will now automatically proceed to the gameplay stage after displaying the controls:
 <img src="https://user-images.githubusercontent.com/50964911/176006645-3bfdce90-a851-4880-88dd-5cc869921136.png" style="width:50%;height:50%">
 
-6. You can try this with up to `4` concurrent instances!
+6. You can try this with up to `four` concurrent instances.
