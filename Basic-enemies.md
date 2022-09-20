@@ -1,4 +1,4 @@
-There are 3 basic enemies that appear in the gameplay scene:
+There are three basic enemies that appear in the gameplay scene:
 
 <table align="center" style="text-align:center;" width="100%">
   <tr>
@@ -27,22 +27,22 @@ There are 3 basic enemies that appear in the gameplay scene:
 
 <br>
 
-All of these enemies are spawned and owned by the `Host or Server` of the network session:
+All of these enemies are spawned and owned by the "Host" or "Server" of the network session:
 
-* `Space Shooter Enemy`: Randomly shoots a bullet that can hurt the player spaceships, but can be defeated with just 1 hit.
+* `Space Shooter Enemy`: Randomly shoots a bullet that can hurt the player spaceships, but can be defeated with just one hit.
 
-* `Space Ghost Enemy`: The heavier enemy type, which needs 3 shots in order to be defeated.
+* `Space Ghost Enemy`: The heavier enemy type, which needs three shots in order to be defeated.
 
-* `Meteorite`: These seemingly harmless obstacles can hurt the player spaceships, and are spawned in different sizes!
+* `Meteorite`: These seemingly harmless obstacles can hurt the player spaceships, and are spawned in different sizes.
 
 <br>
 
-### Enemy Base Class
+### Enemy base class
 
 The `Space Shooter` and the `Space Ghost` inherit from the `BaseEnemyBehavior` base class.
 
 
-#### Enemy Movement
+#### Enemy movement
 A movement pattern gets assigned in the enemy creation. These movement types can be declared in this enum located in the base class. The movement gets randomly selected when the enemy is spawned:
 ```C#
 public class BaseEnemyBehavior : NetworkBehaviour, IDamagable
@@ -73,7 +73,7 @@ public class BaseEnemyBehavior : NetworkBehaviour, IDamagable
 * `sineWave`: The enemy will move from left to right, but following a sine wave pattern with a random wave amplitude.
 
 
-#### Enemy States
+#### Enemy states
 The Space Shooter and Space Ghost run their own small states:
 ```C#
     protected enum EnemyState : byte
@@ -102,4 +102,4 @@ These states are then used on the `Update` function of the base class:
         }
     }
 ```
-If you'd like, you can add more states and functions to this update, to create your own additional states and behaviors!
+You can add more states and functions to this update to create your own additional states and behaviors.
