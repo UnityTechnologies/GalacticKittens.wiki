@@ -1,4 +1,4 @@
-There are 4 main characters to choose from:
+There are four main characters to choose from:
 <table>
   <tr>
     <th>
@@ -34,7 +34,7 @@ There are 4 main characters to choose from:
   </tr>
 </table>
 
-Because of this, we create a scriptableobject for setting the data of every character, in this system you can create more characters or edit the ones created:
+Because of this, we create a scriptable object for setting the data of every character, in this system you can create more characters or edit the ones created:
 ![DataFolder](https://user-images.githubusercontent.com/50964911/176002157-87df3bbc-1ebf-40b2-87cd-a07fecce57fb.png)
 
 <br>
@@ -43,36 +43,36 @@ The player ship has different values that can be modified from the inspector:
 ![PlayerVariants](https://user-images.githubusercontent.com/50964911/176002234-3a11af57-8acf-4a1e-8e81-f6f255f69015.png)
 
 ### Data
-* `Character sprite`: sprite used on the selection screen
+* `Character sprite`: Sprite used on the selection screen
 
-* `Character ship sprite`: sprite of the ship use on the selections creen
+* `Character ship sprite`: Sprite of the ship use on the selections screen
   
-* `Icon sprite`: sprite use on the health UI
+* `Icon sprite`: Sprite use on the health UI
 
 * `Icon death sprite`: Sprite use on the health UI when dead
 
 * `Character name`: Name of the character
 
-* `Spaceship prefab`: spaceship prefab use in the gameplay scene
+* `Spaceship prefab`: Spaceship prefab use in the gameplay scene
 
-* `Spaceship score prefab`: prefab use on the victory/defeat screen
+* `Spaceship score prefab`: Prefab use on the victory/defeat screen
 
-* `Color`: color to identify the character use on different UI and effects
+* `Color`: Color to identify the character use on different UI and effects
 
-* `Dark color`: alternative color to identify the character used on different UI and effects.
+* `Dark color`: Alternative color to identify the character used on different UI and effects.
 
 ### Client Info
 * `ClientId`: id of the client who selected this character
 
-* `PlayerId`: player id of this character can only be (1,2,3 or 4)
+* `PlayerId`: Player id of this character can only be (1,2,3 or 4)
 
-* `IsSelected`: a boolean to check if this character is selected
+* `IsSelected`: A boolean to check if this character is selected
 
 ### Score
-* `Enemies destroyed`: number of enemies this character destroyed during the game session
+* `Enemies destroyed`: Number of enemies this character destroyed during the game session
 
-* `Power ups used`: number of power ups the player used during the game session
+* `Power ups used`: Number of power ups the player used during the game session
 
 <br>
 
-And you can create a new spaceship file by clicking on :`Assets/Galactic Kittens/Character Data` from the editor main toolbar or `Create/Galactic Kittens/Character Data` by right-cliking on the Project window.
+And you can create a new spaceship file by clicking on :`Assets/Galactic Kittens/Character Data` from the editor main toolbar or `Create/Galactic Kittens/Character Data` by right-clicking on the project window.
