@@ -3,7 +3,7 @@ The connection of clients starts with the `MenuManager` script where a player ca
 The main menu you see when you start the game:
 ![MainMenu](https://user-images.githubusercontent.com/50964911/175998438-77bb1442-017c-4377-94f9-b8a3186353c3.png)
 
-Calls the `MenuManager` script in the back-end:
+Calls the `MenuManager` script in the backend:
 ```C#
 public class MenuManager : MonoBehaviour
 {
