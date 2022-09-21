@@ -19,4 +19,4 @@ This scene should only be used once per execution of the application. Afterwards
 This is how the scenes are laid out, every scene has a manager class that sets up the initial information needed to play the scene. On a networked session, you'd normally want to spawn a player for every connected client:<br>
 ![listOfMainScenes](https://user-images.githubusercontent.com/50964911/175995854-22186283-a936-49d9-9522-bf4799e97b0e.png)
 
-For that, the `LoadingSceneManager` class has a method that receives a callback every time a client connects, this is only on server/host side. In this callback we call the manager for each scene to set up the initial data.
+For that, the `LoadingSceneManager` class has a method that receives a callback every time a client connects, this is only on server/host side. In this callback, we call the manager for each scene to set up the initial data.
