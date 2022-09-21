@@ -4,24 +4,24 @@ This class lets you spawn a new `GameObject` on the active networked session. Th
 
 SpawnNewNetworkObject:
 * `Prefab:` The prefab to spawn.
-* `DestroyWithScene:` Defaults to yes, set if you one the prefab to destroy with the scene.
+* `DestroyWithScene:` Defaults to `true`, set if you one the prefab to destroy with the scene.
 
 SpawnNewNetworkObject:
 * `Prefab:` The prefab to spawn.
 * `Position:` Set the position to spawn the prefab.
-* `DestroyWithScene:` Defaults to yes, set if you one the prefab to destroy with the scene.
+* `DestroyWithScene:` Defaults to `true`, set if you one the prefab to destroy with the scene.
 
 SpawnNewNetworkObject:
 * `Prefab:` The prefab to spawn.
 * `Position:` Set the position to spawn the prefab.
 * `Rotation:` Set the rotation of the spawned prefab.
-* `DestroyWithScene:` Defaults to yes, set if you one the prefab to destroy with the scene.
+* `DestroyWithScene:` Defaults to `true`, set if you one the prefab to destroy with the scene.
 
 SpawnNewNetworkObjectChangeOwnershipToClient:
 
 * `Prefab:` The prefab to spawn.
 * `Position:` Set the position to spawn the prefab.
 * `newClientOwnerId:` The id of the client who will own the object.
-* `DestroyWithScene:` Defaults to yes, set if you one the prefab to destroy with the scene.
+* `DestroyWithScene:` Defaults to `true`, set if you one the prefab to destroy with the scene.
 
 Using these methods, you instantiate a prefab on the hosting server and replicate it on all clients. More information on object spawning [here](https://docs-multiplayer.unity3d.com/netcode/current/basics/object-spawning).
