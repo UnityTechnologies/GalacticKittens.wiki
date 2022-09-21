@@ -85,28 +85,28 @@ public class BossEnterState : BaseBossState
 ```
 Here are the other boss states used in the game:
 
-`BossIdleState`: a middle state that just makes the boss idle for some time and the process to the fire state. It is used after the missile attack for some time, but it can be extended for other actions.
+`BossIdleState`: A middle state that just makes the boss idle for some time and the process to the fire state. It is used after the missile attack for some time, but it can be extended for other actions.
 
 `BossFireState`: The main attack of the boss it controls when to fire and use two types of attacks. Also check a random value to change to the special attack Missile Barrage. The fire state can be modified on the editor to change the following:
 
 * **FireCannonSpawningArea**: The transform of the area where the bullets would spawn
-* **Trio bullet prefab**: the prefab for the type of attack with three bullets
-* **Circular bullet prefab**: prefab for the circular attack
+* **Trio bullet prefab**: The prefab for the type of attack with three bullets
+* **Circular bullet prefab**: The prefab for the circular attack
 * **Normal shoot rate of fire**: Time for awaiting between shoots
 * **Idle speed**: the idle speed of the boss when in this state.
 
 `BossMissileBarrage`: Special attack that launches four missiles to track the players for a time and then continue straight. Missile barrage state can be modified on the editor to change the following:
 
 * **Missile spawning area**: The transform position of the spawning areas for every missile, it can be less or more
-* **Missile prefab**: the missle prefab
-* **Missile delay between spawn**: delay between every missile spawn
+* **Missile prefab**: The missile prefab
+* **Missile delay between spawn**: Delay between every missile spawn
 
 `BossDeathState`: Death animation of the the boss. Displays various explosions while shaking the boss GameObject. This state can be modified on the editor to change the following:
-* **Max number of explosions**: the number of explosions to spawn during the explosion effect.
-* **Explosion duration**: how much time should the explosion effect last.
+* **Max number of explosions**: The number of explosions to spawn during the explosion effect.
+* **Explosion duration**: How much time should the explosion effect last.
 * **Explosion positions container**: The container for all the transforms where the explosions should appear.
-* **Explosion vfx**: the vfx of explosion.
-* **Shake speed**: the value of speed on the shake effect.
+* **Explosion vfx**: The vfx of explosion.
+* **Shake speed**: The value of speed on the shake effect.
 * **Shake Amount**: The amount of shake to make.
 
 ### Adding a new boss state
