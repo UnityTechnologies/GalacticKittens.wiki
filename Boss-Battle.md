@@ -107,7 +107,7 @@ Here are the other boss states used in the game:
 * **Explosion positions container**: The container for all the transforms where the explosions should appear.
 * **Explosion vfx**: The vfx of explosion.
 * **Shake speed**: The value of speed on the shake effect.
-* **Shake Amount**: The amount of shake to make.
+* **Shake amount**: The amount of shake to make.
 
 ### Adding a new boss state
 If you'd like to add a new state, first create a new script that inherits from the `BaseBossState` base class. Then, go into the `BossController` class to add the new state as a variable, and into the `SetState()` function as part of the switch statement:
