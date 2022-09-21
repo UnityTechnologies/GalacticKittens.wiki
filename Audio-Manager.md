@@ -1,6 +1,6 @@
 The script controls all the audio from the game. For the background music, there is a simple fade effect on changing between the two backgrounds.
 
-If you want to play a sound effect just call the `AudioManager.Instance.PlaySound(...)` function, passing in the desired audio clip and a volume level with a default volume of `1.0` (*on a scale from 0.0 to 1.0*), which is the max level:
+If you want to play a sound effect, just call the `AudioManager.Instance.PlaySound(...)` function, passing in the desired audio clip and a volume level with a default volume of `1.0` (*on a scale from 0.0 to 1.0*), which is the max level:
 ```C#
 public void PlaySoundEffect(AudioClip clip, float volume = 1f)
 {
