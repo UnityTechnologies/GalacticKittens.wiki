@@ -1,10 +1,10 @@
-The boss battle is the last challenge that players must face and defeat in other to come out victorious in Galactic Kittens.
+The boss battle is the final challenge that players must face to come out victorious in Galactic Kittens.
 ![bossBattle](https://user-images.githubusercontent.com/50964911/176004030-84bf3ee9-fe0b-4493-8d82-0bc33b601561.png)
 
 
 The boss is made of a state machine where every state defines either a pattern of attack, or the idle state. Every state is a script that inherits from the base class `BaseBossState`:
 
-`BaseBossState:` This script should be the parent for all the states created for the boss. It is a simple base class that has two methods for overriding RunState() forrunning the state and StopState() for stopping all the coroutines, the last is used only when changing to death state because it can happen when the boss is already in another state:
+`BaseBossState:` This script should be the parent for all the states created for the boss. It is a simple base class that has two methods for overriding RunState() for running the state and StopState() for stopping all the coroutines, the last is used only when changing to death state because it can happen when the boss is already in another state:
 
 ```C#
 [RequireComponent(typeof(BossController))]
@@ -95,7 +95,7 @@ Here are the other boss states used in the game:
 * **Normal shoot rate of fire**: Time for awaiting between shoots
 * **Idle speed**: the idle speed of the boss when in this state.
 
-`BossMissileBarrage`: Special attack that launches 4 missiles to track the players for a time and then continue straight. Missile barrage state can be modified on the editor to change the following:
+`BossMissileBarrage`: Special attack that launches four missiles to track the players for a time and then continue straight. Missile barrage state can be modified on the editor to change the following:
 
 * **Missile spawning area**: The transform position of the spawning areas for every missile, it can be less or more
 * **Missile prefab**: the missle prefab
@@ -109,8 +109,8 @@ Here are the other boss states used in the game:
 * **Shake speed**: the value of speed on the shake effect.
 * **Shake Amount**: The amount of shake to make.
 
-### Adding a New Boss State
-If you'd like to add a new state, first create the a new script that inherits from the `BaseBossState` base class. Then, go into the `BossController` class to add the new state as a variable, and into the `SetState()` function as part of the switch statement:
+### Adding a new boss state
+If you'd like to add a new state, first create a new script that inherits from the `BaseBossState` base class. Then, go into the `BossController` class to add the new state as a variable, and into the `SetState()` function as part of the switch statement:
 
 ```C#
 public class BossController : NetworkBehaviour
