@@ -14,7 +14,7 @@ There are three basic enemies that appear in the gameplay scene:
   </tr>
   <tr>
     <th>
-      <p>Shooter Shooter</p>
+      <p>Space Shooter</p>
     </th>
     <th>
       <p>Space Ghost</p>
