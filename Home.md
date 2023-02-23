@@ -22,7 +22,7 @@ As an additional resource, our good friend <a href="https://www.youtube.com/@Cod
 <br>
 
 <p>
-And for developers that are new to Netcode for GameObjects, or multiplayer development in general. Here's a link to his <a href="https://youtu.be/3yuBOB3VrCk">Unity Multiplayer Tutorial! </a>
+And for developers that are new to Netcode for GameObjects or multiplayer development in general, Here's a link to his <a href="https://youtu.be/3yuBOB3VrCk">Unity Multiplayer Tutorial!</a>
 </p>
     </th>
   </tr>
